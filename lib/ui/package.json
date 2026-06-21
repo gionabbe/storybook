@@ -62,7 +62,7 @@
     "rfdc": "^1.1.4",
     "semver": "^7.3.2",
     "store2": "^2.7.1",
-    "telejson": "^4.0.0"
+    "telejson": "^6.0.0"
   },
   "devDependencies": {
     "@babel/core": "^7.9.6",
