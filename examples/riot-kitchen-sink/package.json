@@ -14,7 +14,7 @@
     "riot-hot-reload": "^1.0.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.9.6",
+    "@babel/core": "^8.0.1",
     "@storybook/addon-a11y": "6.0.0-beta.18",
     "@storybook/addon-actions": "6.0.0-beta.18",
     "@storybook/addon-backgrounds": "6.0.0-beta.18",
@@ -33,7 +33,7 @@
     "riot-tag-loader": "^2.1.0",
     "svg-url-loader": "^5.0.0",
     "webpack": "^4.33.0",
-    "webpack-dev-server": "^3.8.2"
+    "webpack-dev-server": "^6.0.0"
   },
   "storybook": {
     "chromatic": {
